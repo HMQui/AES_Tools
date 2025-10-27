@@ -1,0 +1,96 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "C/C++: g++.exe build active file (UCRT64)",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-g2",
+                "-O3",
+                "-DNDEBUG",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe",
+                "${fileDirname}\\aes_kat.cpp",
+                "${fileDirname}\\aes_helpers.cpp",
+                "-D_WIN32_WINNT=0x0A00",
+                "-L${workspaceFolder}\\lib\\cryptopp\\gcc",
+                "-l:libcryptopp.a",
+                "-I${workspaceFolder}\\include\\cryptopp",
+                "-Wall"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "type": "shell",
+            "label": "C/C++: cl.exe build active file (MSVC)",
+            "command": "cl.exe",
+            "args": [
+                "/EHsc",
+                "/Zi",
+                "/MTd",
+                "/O2",
+                "/Fe:${fileDirname}\\${fileBasenameNoExtension}.exe",
+                "${file}",
+                "${fileDirname}\\aes_kat.cpp",
+                "${fileDirname}\\aes_helpers.cpp",
+                "/I${workspaceFolder}\\include\\cryptopp",
+                "/link",
+                "/LIBPATH:${workspaceFolder}\\lib\\cryptopp\\msvc",
+                "cryptlib.lib"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$msCompile"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "compiler: Microsoft cl.exe"
+        },
+        {
+            "type": "shell",
+            "label": "C/C++: clang++ build active file (UCRT64)",
+            "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe",
+            "args": [
+                "-std=c++17",
+                "-DNDEBUG",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe",
+                "${fileDirname}\\aes_kat.cpp",
+                "${fileDirname}\\aes_helpers.cpp",
+                "-D_WIN32_WINNT=0x0A00",
+                "-lpthread",
+                "-L${workspaceFolder}\\lib\\cryptopp\\clang",
+                "-l:libcryptopp.a",
+                "-I${workspaceFolder}\\include\\cryptopp",
+                "-Wall"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "compiler: Clang++ (UCRT64)"
+        }
+    ]
+}

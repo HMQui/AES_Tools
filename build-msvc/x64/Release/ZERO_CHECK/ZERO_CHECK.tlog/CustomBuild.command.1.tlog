@@ -1,0 +1,10 @@
+^D:\UIT\HK5\MATMAHOC\THUCHANH\LAB2\BTVN\BUILD-MSVC\CMAKEFILES\6190FEBB212514F15E9D9D1461104645\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/UIT/HK5/MatMaHoc/ThucHanh/Lab2/BTVN -BD:/UIT/HK5/MatMaHoc/ThucHanh/Lab2/BTVN/build-msvc --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/UIT/HK5/MatMaHoc/ThucHanh/Lab2/BTVN/build-msvc/AES_TOOLS.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

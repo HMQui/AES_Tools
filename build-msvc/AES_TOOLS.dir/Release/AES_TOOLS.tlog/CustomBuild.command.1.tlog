@@ -1,0 +1,10 @@
+^D:\UIT\HK5\MATMAHOC\THUCHANH\LAB2\BTVN\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/UIT/HK5/MatMaHoc/ThucHanh/Lab2/BTVN -BD:/UIT/HK5/MatMaHoc/ThucHanh/Lab2/BTVN/build-msvc --check-stamp-file D:/UIT/HK5/MatMaHoc/ThucHanh/Lab2/BTVN/build-msvc/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

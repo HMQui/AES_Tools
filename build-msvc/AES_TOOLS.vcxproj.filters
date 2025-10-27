@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\UIT\HK5\MatMaHoc\ThucHanh\Lab2\BTVN\AES_Cryptopp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\UIT\HK5\MatMaHoc\ThucHanh\Lab2\BTVN\aes_kat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\UIT\HK5\MatMaHoc\ThucHanh\Lab2\BTVN\aes_helpers.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\UIT\HK5\MatMaHoc\ThucHanh\Lab2\BTVN\aes_common.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\UIT\HK5\MatMaHoc\ThucHanh\Lab2\BTVN\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{186BC8ED-2E52-31F5-AA9F-7D644BCACBFD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{38FE3A01-7BEC-325F-BA7F-A4E8B8D657AD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,7 @@
+{
+  "alg": "AES-256",
+  "encode": "raw",
+  "iv": "4f64a04238c397639108ef7fa41ad39d",
+  "mode": "CBC",
+  "timestamp": "1761476139"
+}
